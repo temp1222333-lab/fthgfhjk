@@ -1,0 +1,10 @@
+# Maximum number of materials shown per catalogue page (9-45).
+items-per-page: 45
+# If true, hide technical/utility items that are not normally useful in PvP.
+hide-technical-items: false
+# If true, players may use items that have no survival obtain method.
+allow-all-materials: true
+messages:
+  prefix: '&8[&bCustomKit&8] '
+  saved: '&aYour StrikePractice custom kit has been saved.'
+  no-items: '&cNo matching items found.'

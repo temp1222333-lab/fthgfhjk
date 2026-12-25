@@ -1,0 +1,12 @@
+name: StrikePracticeFullCustomKit
+version: 1.0.0
+main: dev.customkit.FullCustomKitPlugin
+api-version: '1.21'
+depend: [StrikePractice]
+authors: [OpenAI]
+description: Full material browser and native StrikePractice custom kit editor
+permissions:
+  fullcustomkit.use:
+    default: true
+  fullcustomkit.admin:
+    default: op
